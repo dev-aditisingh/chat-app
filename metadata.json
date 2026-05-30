@@ -1,0 +1,6 @@
+{
+  "name": "Chat Group App",
+  "description": "A real-time group chat simulation using React and LocalStorage. Feature-rich, responsive, and perfect for a college project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
